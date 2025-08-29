@@ -1,0 +1,11 @@
+# Токен телеграм бота
+TG_TOKEN: TOKEN
+
+# tg id админа бота
+ADMIN_ID: 123
+
+# База данных aiosqlite
+DB_FILE: db
+
+# Часовой пояс
+TIMEZONE: Europe/Moscow

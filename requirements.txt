@@ -1,0 +1,10 @@
+aiogram
+sqlalchemy
+aiosqlite
+pytz
+PyYAML==6.0.1
+bs4
+requests
+lxml
+apscheduler
+playwright
